@@ -1,0 +1,4 @@
+[submodule "linux-orangepi"]
+	path = linux-orangepi
+	url = https://github.com/haohao-brian/linux-orangepi.git
+	branch = orange-pi-6.6-cix

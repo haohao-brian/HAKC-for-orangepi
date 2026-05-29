@@ -1,0 +1,4 @@
+PMC-Pass/build/
+*.o
+*.so
+*.ko
